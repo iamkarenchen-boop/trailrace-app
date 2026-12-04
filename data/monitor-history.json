@@ -579,6 +579,70 @@
       ],
       "removedEvidenceSnippets": [],
       "description": "Potentially relevant page text changed. Snippets and categories are automated hints, not confirmed facts."
+    },
+    {
+      "raceId": "istria",
+      "detectedAt": "2026-12-04T04:37:32+00:00",
+      "type": "page_keyword_change",
+      "status": "needs_review",
+      "sourceUrl": "https://istria.utmb.world/",
+      "categories": [
+        {
+          "category": "other_page_text",
+          "priority": "low"
+        }
+      ],
+      "addedEvidenceSnippets": [
+        "reate an account! create your account join us list of races volunteers media & press registration stay in touch newsletter sign up contact us follow us privacy policy terms & conditions cookies preferences © 2023 utmb all rights reserved follow th"
+      ],
+      "removedEvidenceSnippets": [
+        "reate an account! create your account join us list of races volunteers media & press registration stay in touch newsletter sign up contact us follow us privacy policy terms & conditions cookies preferences © 2023 utmb all rights reserved"
+      ],
+      "description": "Potentially relevant page text changed. Snippets and categories are automated hints, not confirmed facts."
+    },
+    {
+      "raceId": "chianti",
+      "detectedAt": "2026-12-04T04:37:32+00:00",
+      "type": "page_keyword_change",
+      "status": "needs_review",
+      "sourceUrl": "https://chianti.utmb.world/",
+      "categories": [
+        {
+          "category": "other_page_text",
+          "priority": "low"
+        }
+      ],
+      "addedEvidenceSnippets": [
+        "ions privacy policy cookies preferences © 2023 copyright. ultra-trail® and utmb® are registered trademarks. follow the races live",
+        "r account join us sponsorship volunteer press stay in touch contact us term of sales registrations conditions follow us terms & conditions privacy policy cookies preferences © 2023 copyright. ultra-trail® and utmb® are registered trademarks. follo"
+      ],
+      "removedEvidenceSnippets": [
+        "ions privacy policy cookies preferences © 2023 copyright. ultra-trail® and utmb® are registered trademarks.",
+        "r account join us sponsorship volunteer press stay in touch contact us term of sales registrations conditions follow us terms & conditions privacy policy cookies preferences © 2023 copyright. ultra-trail® and utmb® are registered trademarks."
+      ],
+      "description": "Potentially relevant page text changed. Snippets and categories are automated hints, not confirmed facts."
+    },
+    {
+      "raceId": "official_chianti_chiantiultratrail_2027",
+      "detectedAt": "2026-12-04T04:37:32+00:00",
+      "type": "page_keyword_change",
+      "status": "needs_review",
+      "sourceUrl": "https://chianti.utmb.world/races/cut",
+      "categories": [
+        {
+          "category": "other_page_text",
+          "priority": "low"
+        }
+      ],
+      "addedEvidenceSnippets": [
+        "ions privacy policy cookies preferences © 2023 copyright. ultra-trail® and utmb® are registered trademarks. follow the races live",
+        "see more join us sponsorship volunteer press stay in touch contact us term of sales registrations conditions follow us terms & conditions privacy policy cookies preferences © 2023 copyright. ultra-trail® and utmb® are registered trademarks. follo"
+      ],
+      "removedEvidenceSnippets": [
+        "ions privacy policy cookies preferences © 2023 copyright. ultra-trail® and utmb® are registered trademarks.",
+        "see more join us sponsorship volunteer press stay in touch contact us term of sales registrations conditions follow us terms & conditions privacy policy cookies preferences © 2023 copyright. ultra-trail® and utmb® are registered trademarks."
+      ],
+      "description": "Potentially relevant page text changed. Snippets and categories are automated hints, not confirmed facts."
     }
   ]
 }
