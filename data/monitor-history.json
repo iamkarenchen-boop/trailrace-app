@@ -870,6 +870,46 @@
         "content utmb ® world utmb world series events select the event you're interested in register to discover the race asia 10 - 12 december 2026 07 - 10 january 2027 05 - 07 march 2027 09 - 11 april 2027 16 - 18 april 2027 29 april - 02 may 2027"
       ],
       "description": "Potentially relevant page text changed. Snippets and categories are automated hints, not confirmed facts."
+    },
+    {
+      "raceId": "istria",
+      "detectedAt": "2026-12-11T19:44:53+00:00",
+      "type": "page_keyword_change",
+      "status": "needs_review",
+      "sourceUrl": "https://istria.utmb.world/",
+      "categories": [
+        {
+          "category": "registration_open",
+          "priority": "high"
+        },
+        {
+          "category": "eligibility",
+          "priority": "high"
+        }
+      ],
+      "addedEvidenceSnippets": [
+        "ance 42 km elevation gain 1000 m+ race details full 4th april 2027 21k race category running stones 1 distance 21.5 km elevation gain 157 m+ race details last 50 entries for istria 69k see more event 88% sold start lines are filling in for 2027 and",
+        "ation gain 6800 m+ race details registrations open 3rd april 2027 110k race category running stones 3 distance 111 km elevation gain 4200 m+ race details registrations open 3rd april 2027 69k race category running stones 2 distance 69.6 km elevation",
+        "dinary more entries available we have released entries for istria 69k and istria 42k register here more entries available we have released entries for istria 69k and istria 42k about the race istria 100 by utmb started in 2013 and today it gat",
+        "k race category running stones 3 distance 111 km elevation gain 4200 m+ race details registrations open 3rd april 2027 69k race category running stones 2 distance 69.6 km elevation gain 2400 m+ race details registrations open 3rd april 2027 42k ra",
+        "k race category running stones 4 distance 168 km elevation gain 6800 m+ race details registrations open 3rd april 2027 110k race category running stones 3 distance 111 km elevation gain 4200 m+ race details registrations open 3rd april 2027 69k ra",
+        "of fame get involved join the adventure partners contact us get notified utmb store register now homepage races menu live sign in meet your extraordinary more entries available we have released entries for istria 69k and istria 42k register h",
+        "race category running stones 2 distance 69.6 km elevation gain 2400 m+ race details registrations open 3rd april 2027 42k race category running stones 2 distance 42 km elevation gain 1000 m+ race details full 4th april 2027 21k race category runn",
+        "vation gain 2400 m+ race details registrations open 3rd april 2027 42k race category running stones 2 distance 42 km elevation gain 1000 m+ race details full 4th april 2027 21k race category running stones 1 distance 21.5 km elevation gain 157 m+ ra"
+      ],
+      "removedEvidenceSnippets": [
+        "2k race category running stones 2 distance 42 km elevation gain 1000 m+ race details registrations open 4th april 2027 21k race category running stones 1 distance 21.5 km elevation gain 157 m+ race details last 50 entries for istria 69k see more e",
+        "ation gain 6800 m+ race details registrations open 3rd april 2027 110k race category running stones 3 distance 111 km elevation gain 4200 m+ race details full 3rd april 2027 69k race category running stones 2 distance 69.6 km elevation gain 2400 m+",
+        "ce 69.6 km elevation gain 2400 m+ race details full 3rd april 2027 42k race category running stones 2 distance 42 km elevation gain 1000 m+ race details registrations open 4th april 2027 21k race category running stones 1 distance 21.5 km elevation",
+        "k race category running stones 4 distance 168 km elevation gain 6800 m+ race details registrations open 3rd april 2027 110k race category running stones 3 distance 111 km elevation gain 4200 m+ race details full 3rd april 2027 69k race category ru",
+        "nce 111 km elevation gain 4200 m+ race details full 3rd april 2027 69k race category running stones 2 distance 69.6 km elevation gain 2400 m+ race details full 3rd april 2027 42k race category running stones 2 distance 42 km elevation gain 1000 m+ r",
+        "now homepage races menu live sign in meet your extraordinary last entries available register here last entries available about the race istria 100 by utmb started in 2013 and today it gathers more than 3000 runners from all over the world. in",
+        "of fame get involved join the adventure partners contact us get notified utmb store register now homepage races menu live sign in meet your extraordinary last entries available register here last entries available about the race istria 100 by",
+        "vation gain 1000 m+ race details registrations open 4th april 2027 21k race category running stones 1 distance 21.5 km elevation gain 157 m+ race details last 50 entries for istria 69k see more event 88% sold start lines are filling in for 2027 and"
+      ],
+      "description": "Potentially relevant page text changed. Snippets and categories are automated hints, not confirmed facts.",
+      "issueNumber": 10,
+      "issueUrl": "https://github.com/iamkarenchen-boop/trailrace-app/issues/10"
     }
   ]
 }
