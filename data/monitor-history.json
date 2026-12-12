@@ -910,6 +910,34 @@
       "description": "Potentially relevant page text changed. Snippets and categories are automated hints, not confirmed facts.",
       "issueNumber": 10,
       "issueUrl": "https://github.com/iamkarenchen-boop/trailrace-app/issues/10"
+    },
+    {
+      "raceId": "mozart",
+      "detectedAt": "2026-12-12T18:26:43+00:00",
+      "type": "page_keyword_change",
+      "status": "needs_review",
+      "sourceUrl": "https://mozart.utmb.world/",
+      "categories": [
+        {
+          "category": "eligibility",
+          "priority": "high"
+        }
+      ],
+      "addedEvidenceSnippets": [
+        "0 race category running stones 4 distance 119 km elevation gain 6000 m+ race details registrations open 5th june 2027 mozart ultra race category running stones 3 distance 84 km elevation gain 4400 m+ race details full 5th june 2027 mozart marathon",
+        "ain 6000 m+ race details registrations open 5th june 2027 mozart ultra race category running stones 3 distance 84 km elevation gain 4400 m+ race details full 5th june 2027 mozart marathon race category running stones 2 distance 44 km elevation gain",
+        "elevation gain 4400 m+ race details full 5th june 2027 mozart marathon race category running stones 2 distance 44 km elevation gain 1600 m+ race details full 5th june 2027 mozart half marathon race category running stones 1 distance 28 km elevation",
+        "en 5th june 2027 mozart lake trail distance 12 km elevation gain 200 m+ race details registrations open 5th june 2027 mozart ultra relay distance 84 km elevation gain 4400 m+ race details sign up for mozart 100 by utmb announcements fill out the f"
+      ],
+      "removedEvidenceSnippets": [
+        "0 race category running stones 4 distance 119 km elevation gain 6000 m+ race details registrations open 5th june 2027 mozart ultra race category running stones 3 distance 84 km elevation gain 4800 m+ race details full 5th june 2027 mozart marathon",
+        "ain 6000 m+ race details registrations open 5th june 2027 mozart ultra race category running stones 3 distance 84 km elevation gain 4800 m+ race details full 5th june 2027 mozart marathon race category running stones 2 distance 44 km elevation gain",
+        "elevation gain 4800 m+ race details full 5th june 2027 mozart marathon race category running stones 2 distance 44 km elevation gain 1600 m+ race details full 5th june 2027 mozart half marathon race category running stones 1 distance 28 km elevation",
+        "en 5th june 2027 mozart lake trail distance 12 km elevation gain 200 m+ race details registrations open 5th june 2027 mozart ultra relay distance 84 km elevation gain 4800 m+ race details sign up for mozart 100 by utmb announcements fill out the f"
+      ],
+      "description": "Potentially relevant page text changed. Snippets and categories are automated hints, not confirmed facts.",
+      "issueNumber": 11,
+      "issueUrl": "https://github.com/iamkarenchen-boop/trailrace-app/issues/11"
     }
   ]
 }
