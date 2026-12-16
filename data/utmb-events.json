@@ -1,6 +1,6 @@
 {
   "source": "https://utmb.world/utmb-world-series-events",
-  "checkedAt": "2026-12-02T05:24:33+00:00",
+  "checkedAt": "2026-12-16T14:28:34+00:00",
   "scope": "event_series_only",
   "count": 71,
   "events": [
@@ -269,7 +269,7 @@
       "slug": "kosciuszko",
       "name": "Kosciuszko",
       "officialUrl": "https://kosciuszko.utmb.world/",
-      "dateRangeText": "26 - 28 November 2026",
+      "dateRangeText": "25 - 27 November 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
