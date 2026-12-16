@@ -1017,6 +1017,28 @@
       "description": "Potentially relevant page text changed. Snippets and categories are automated hints, not confirmed facts.",
       "issueNumber": 14,
       "issueUrl": "https://github.com/iamkarenchen-boop/trailrace-app/issues/14"
+    },
+    {
+      "raceId": "official_chianti_chiantiultratrail_2027",
+      "detectedAt": "2026-12-16T14:31:31+00:00",
+      "type": "page_keyword_change",
+      "status": "needs_review",
+      "sourceUrl": "https://chianti.utmb.world/races/cut",
+      "categories": [
+        {
+          "category": "eligibility",
+          "priority": "high"
+        }
+      ],
+      "addedEvidenceSnippets": [
+        "lunteers contact us ultra trail village inclusion and diversity utmb live utmb store registrations homepage races menu news sign in chianti ultra trail from sunrise to sunset amidst the chianti vineyards race category running stones 3 finals acces"
+      ],
+      "removedEvidenceSnippets": [
+        "lunteers contact us ultra trail village inclusion and diversity utmb live utmb store registrations list of races cut homepage races menu news sign in chianti ultra trail from sunrise to sunset amidst the chianti vineyards race category running sto"
+      ],
+      "description": "Potentially relevant page text changed. Snippets and categories are automated hints, not confirmed facts.",
+      "issueNumber": 15,
+      "issueUrl": "https://github.com/iamkarenchen-boop/trailrace-app/issues/15"
     }
   ]
 }
