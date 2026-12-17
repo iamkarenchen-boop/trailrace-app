@@ -1039,6 +1039,26 @@
       "description": "Potentially relevant page text changed. Snippets and categories are automated hints, not confirmed facts.",
       "issueNumber": 15,
       "issueUrl": "https://github.com/iamkarenchen-boop/trailrace-app/issues/15"
+    },
+    {
+      "raceId": "andorra",
+      "detectedAt": "2026-12-17T09:59:06+00:00",
+      "type": "page_keyword_change",
+      "status": "needs_review",
+      "sourceUrl": "https://andorra.utmb.world/",
+      "categories": [
+        {
+          "category": "other_page_text",
+          "priority": "low"
+        }
+      ],
+      "addedEvidenceSnippets": [
+        "ntact us get notified get excited news sportograf photos the wall of fame utmb store register homepage races menu live sign in where every trail tells a story charity bibs available strictly limited number of charity bibs for the trail 50k gen"
+      ],
+      "removedEvidenceSnippets": [
+        "ntact us get notified get excited news sportograf photos the wall of fame utmb store register homepage races menu news sign in where every trail tells a story charity bibs available strictly limited number of charity bibs for the trail 50k gen"
+      ],
+      "description": "Potentially relevant page text changed. Snippets and categories are automated hints, not confirmed facts."
     }
   ]
 }
