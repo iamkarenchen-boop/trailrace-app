@@ -1,37 +1,37 @@
 {
-  "checkedAt": "2026-12-16T15:39:11+00:00",
+  "checkedAt": "2026-12-17T11:16:35+00:00",
   "raceCount": 29,
   "uniqueSourceCount": 7,
-  "reachableSourceCount": 7,
+  "reachableSourceCount": 4,
   "scope": "source_reachability_only",
   "sources": {
     "https://andorra.utmb.world/": {
-      "status": "reachable",
-      "checkedAt": "2026-12-16T15:39:11+00:00"
+      "status": "error",
+      "errorType": "HTTPError"
     },
     "https://chianti.utmb.world/": {
-      "status": "reachable",
-      "checkedAt": "2026-12-16T15:39:11+00:00"
+      "status": "error",
+      "errorType": "HTTPError"
     },
     "https://chianti.utmb.world/races/cut": {
-      "status": "reachable",
-      "checkedAt": "2026-12-16T15:39:11+00:00"
+      "status": "error",
+      "errorType": "HTTPError"
     },
     "https://istria.utmb.world/races": {
       "status": "reachable",
-      "checkedAt": "2026-12-16T15:39:11+00:00"
+      "checkedAt": "2026-12-17T11:16:35+00:00"
     },
     "https://lavaredo.utmb.world/races": {
       "status": "reachable",
-      "checkedAt": "2026-12-16T15:39:11+00:00"
+      "checkedAt": "2026-12-17T11:16:35+00:00"
     },
     "https://montblanc.utmb.world/races": {
       "status": "reachable",
-      "checkedAt": "2026-12-16T15:39:11+00:00"
+      "checkedAt": "2026-12-17T11:16:35+00:00"
     },
     "https://mozart.utmb.world/": {
       "status": "reachable",
-      "checkedAt": "2026-12-16T15:39:11+00:00"
+      "checkedAt": "2026-12-17T11:16:35+00:00"
     }
   },
   "races": [
@@ -142,7 +142,7 @@
     {
       "raceId": "official_chianti_chiantiwinerun_2027",
       "sourceUrl": "https://chianti.utmb.world/",
-      "sourceStatus": "reachable",
+      "sourceStatus": "error",
       "lastDataVerifiedAt": "2026-11-17",
       "dataCurrent": false,
       "note": "Source reachability is not verification of distance, date, elevation, stones or registration."
@@ -150,7 +150,7 @@
     {
       "raceId": "official_chianti_chiantihalftrail_2027",
       "sourceUrl": "https://chianti.utmb.world/",
-      "sourceStatus": "reachable",
+      "sourceStatus": "error",
       "lastDataVerifiedAt": "2026-11-17",
       "dataCurrent": false,
       "note": "Source reachability is not verification of distance, date, elevation, stones or registration."
@@ -158,7 +158,7 @@
     {
       "raceId": "official_chianti_chiantimarathontrail_2027",
       "sourceUrl": "https://chianti.utmb.world/",
-      "sourceStatus": "reachable",
+      "sourceStatus": "error",
       "lastDataVerifiedAt": "2026-11-17",
       "dataCurrent": false,
       "note": "Source reachability is not verification of distance, date, elevation, stones or registration."
@@ -166,7 +166,7 @@
     {
       "raceId": "official_chianti_chiantiultratrail_2027",
       "sourceUrl": "https://chianti.utmb.world/races/cut",
-      "sourceStatus": "reachable",
+      "sourceStatus": "error",
       "lastDataVerifiedAt": "2026-11-17",
       "dataCurrent": false,
       "note": "Source reachability is not verification of distance, date, elevation, stones or registration."
@@ -174,7 +174,7 @@
     {
       "raceId": "official_chianti_ultratrailchianticastles_2027",
       "sourceUrl": "https://chianti.utmb.world/",
-      "sourceStatus": "reachable",
+      "sourceStatus": "error",
       "lastDataVerifiedAt": "2026-11-17",
       "dataCurrent": false,
       "note": "Source reachability is not verification of distance, date, elevation, stones or registration."
@@ -182,7 +182,7 @@
     {
       "raceId": "official_andorra_ultra105k_2027",
       "sourceUrl": "https://andorra.utmb.world/",
-      "sourceStatus": "reachable",
+      "sourceStatus": "error",
       "lastDataVerifiedAt": "2026-11-17",
       "dataCurrent": false,
       "note": "Source reachability is not verification of distance, date, elevation, stones or registration."
@@ -190,7 +190,7 @@
     {
       "raceId": "official_andorra_trail80k_2027",
       "sourceUrl": "https://andorra.utmb.world/",
-      "sourceStatus": "reachable",
+      "sourceStatus": "error",
       "lastDataVerifiedAt": "2026-11-17",
       "dataCurrent": false,
       "note": "Source reachability is not verification of distance, date, elevation, stones or registration."
@@ -198,7 +198,7 @@
     {
       "raceId": "official_andorra_trail50k_2027",
       "sourceUrl": "https://andorra.utmb.world/",
-      "sourceStatus": "reachable",
+      "sourceStatus": "error",
       "lastDataVerifiedAt": "2026-11-17",
       "dataCurrent": false,
       "note": "Source reachability is not verification of distance, date, elevation, stones or registration."
@@ -206,7 +206,7 @@
     {
       "raceId": "official_andorra_trail25k_2027",
       "sourceUrl": "https://andorra.utmb.world/",
-      "sourceStatus": "reachable",
+      "sourceStatus": "error",
       "lastDataVerifiedAt": "2026-11-17",
       "dataCurrent": false,
       "note": "Source reachability is not verification of distance, date, elevation, stones or registration."
@@ -214,7 +214,7 @@
     {
       "raceId": "official_andorra_trail10km_2027",
       "sourceUrl": "https://andorra.utmb.world/",
-      "sourceStatus": "reachable",
+      "sourceStatus": "error",
       "lastDataVerifiedAt": "2026-11-17",
       "dataCurrent": false,
       "note": "Source reachability is not verification of distance, date, elevation, stones or registration."
