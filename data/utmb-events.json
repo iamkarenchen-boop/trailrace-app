@@ -1,6 +1,6 @@
 {
   "source": "https://utmb.world/utmb-world-series-events",
-  "checkedAt": "2026-12-16T14:28:34+00:00",
+  "checkedAt": "2026-12-18T09:41:31+00:00",
   "scope": "event_series_only",
   "count": 71,
   "events": [
@@ -9,7 +9,7 @@
       "slug": "alsace",
       "name": "Alsace",
       "officialUrl": "https://alsace.utmb.world/",
-      "dateRangeText": "13 - 16 May 2027",
+      "dateRangeText": "Trail Alsace by UTMB 13 - 16 May 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -19,7 +19,7 @@
       "slug": "amazean",
       "name": "Amazean",
       "officialUrl": "https://amazean.utmb.world/",
-      "dateRangeText": "29 April - 02 May 2027",
+      "dateRangeText": "Amazean Jungle Thailand by UTMB 29 April - 02 May 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -29,7 +29,7 @@
       "slug": "andorra",
       "name": "Andorra",
       "officialUrl": "https://andorra.utmb.world/",
-      "dateRangeText": "10 - 13 June 2027",
+      "dateRangeText": "Trail 100 Andorra by UTMB 10 - 13 June 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -39,7 +39,7 @@
       "slug": "arcofattrition",
       "name": "Arcofattrition",
       "officialUrl": "https://arcofattrition.utmb.world/",
-      "dateRangeText": "22 - 24 January 2027",
+      "dateRangeText": "Arc of Attrition by UTMB® 22 - 24 January 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -49,7 +49,7 @@
       "slug": "bariloche",
       "name": "Bariloche",
       "officialUrl": "https://bariloche.utmb.world/",
-      "dateRangeText": "17 - 22 November 2027",
+      "dateRangeText": "Patagonia BARILOCHE by UTMB 17 - 22 November 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -59,7 +59,7 @@
       "slug": "borealys",
       "name": "Borealys",
       "officialUrl": "https://borealys.utmb.world/",
-      "dateRangeText": "12 - 15 August 2027",
+      "dateRangeText": "Boréalys Mont-Tremblant by UTMB 12 - 15 August 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -69,7 +69,7 @@
       "slug": "bucovina",
       "name": "Bucovina",
       "officialUrl": "https://bucovina.utmb.world/",
-      "dateRangeText": "23 - 25 July 2027",
+      "dateRangeText": "Bucovina Ultra Rocks by UTMB 23 - 25 July 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -79,7 +79,7 @@
       "slug": "canyons",
       "name": "Canyons",
       "officialUrl": "https://canyons.utmb.world/",
-      "dateRangeText": "22 - 25 April 2027",
+      "dateRangeText": "HOKA Canyons Endurance Runs™ by UTMB® 22 - 25 April 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -89,7 +89,7 @@
       "slug": "chattanooga",
       "name": "Chattanooga",
       "officialUrl": "https://chattanooga.utmb.world/",
-      "dateRangeText": "04 - 06 June 2027",
+      "dateRangeText": "Ultra Trail Chattanooga by UTMB 04 - 06 June 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -99,7 +99,7 @@
       "slug": "chiangmai",
       "name": "Chiangmai",
       "officialUrl": "https://chiangmai.utmb.world/",
-      "dateRangeText": "27 November - 06 December 2026",
+      "dateRangeText": "HOKA Chiang Mai Thailand by UTMB® 27 November - 06 December 2026",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -109,7 +109,7 @@
       "slug": "chianti",
       "name": "Chianti",
       "officialUrl": "https://chianti.utmb.world/",
-      "dateRangeText": "18 - 21 March 2027",
+      "dateRangeText": "Chianti Ultra Trail by UTMB 18 - 21 March 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -119,7 +119,7 @@
       "slug": "chihuahua",
       "name": "Chihuahua",
       "officialUrl": "https://chihuahua.utmb.world/",
-      "dateRangeText": "01 - 03 October 2026",
+      "dateRangeText": "Chihuahua by UTMB® 01 - 03 October 2026",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -129,7 +129,7 @@
       "slug": "dajingmen",
       "name": "Dajingmen",
       "officialUrl": "https://dajingmen.utmb.world/",
-      "dateRangeText": "11 - 13 September 2026",
+      "dateRangeText": "JD Ultra-Trail Great Wall by UTMB® 11 - 13 September 2026",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -139,7 +139,7 @@
       "slug": "desertrats",
       "name": "Desertrats",
       "officialUrl": "https://desertrats.utmb.world/",
-      "dateRangeText": "08 - 11 April 2027",
+      "dateRangeText": "Desert RATS Trail Running Festival by UTMB 08 - 11 April 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -149,7 +149,7 @@
       "slug": "eiger",
       "name": "Eiger",
       "officialUrl": "https://eiger.utmb.world/",
-      "dateRangeText": "14 - 18 July 2027",
+      "dateRangeText": "Eiger Ultra Trail by UTMB 14 - 18 July 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -159,7 +159,7 @@
       "slug": "eryri",
       "name": "Eryri",
       "officialUrl": "https://eryri.utmb.world/",
-      "dateRangeText": "14 - 16 May 2027",
+      "dateRangeText": "Eryri by UTMB® 14 - 16 May 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -169,7 +169,7 @@
       "slug": "gauja",
       "name": "Gauja",
       "officialUrl": "https://gauja.utmb.world/",
-      "dateRangeText": "06 - 08 August 2027",
+      "dateRangeText": "Gauja Trail by UTMB 06 - 08 August 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -179,7 +179,7 @@
       "slug": "grindstone",
       "name": "Grindstone",
       "officialUrl": "https://grindstone.utmb.world/",
-      "dateRangeText": "23 - 26 September 2027",
+      "dateRangeText": "Grindstone Trail Running Festival 23 - 26 September 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -189,7 +189,7 @@
       "slug": "hiroshima",
       "name": "Hiroshima",
       "officialUrl": "https://hiroshima.utmb.world/",
-      "dateRangeText": "09 - 11 April 2027",
+      "dateRangeText": "Hiroshima Ultra-Trail by UTMB® 09 - 11 April 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -199,7 +199,7 @@
       "slug": "istria",
       "name": "Istria",
       "officialUrl": "https://istria.utmb.world/",
-      "dateRangeText": "01 - 04 April 2027",
+      "dateRangeText": "Istria 100 by UTMB 01 - 04 April 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -209,7 +209,7 @@
       "slug": "jujuy",
       "name": "Jujuy",
       "officialUrl": "https://jujuy.utmb.world/",
-      "dateRangeText": "31 March - 04 April 2027",
+      "dateRangeText": "Jujuy Fuerza Sagrada by UTMB 31 March - 04 April 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -219,7 +219,7 @@
       "slug": "julianalps",
       "name": "Julianalps",
       "officialUrl": "https://julianalps.utmb.world/",
-      "dateRangeText": "16 - 19 September 2027",
+      "dateRangeText": "Julian Alps Trail Run by UTMB 16 - 19 September 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -229,7 +229,7 @@
       "slug": "kackar",
       "name": "Kackar",
       "officialUrl": "https://kackar.utmb.world/",
-      "dateRangeText": "10 - 12 September 2027",
+      "dateRangeText": "Kaçkar by UTMB 10 - 12 September 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -239,7 +239,7 @@
       "slug": "kagaspa",
       "name": "Kagaspa",
       "officialUrl": "https://kagaspa.utmb.world/",
-      "dateRangeText": "17 - 20 June 2027",
+      "dateRangeText": "Kagaspa Trail Endurance 100 by UTMB 17 - 20 June 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -249,7 +249,7 @@
       "slug": "kat",
       "name": "Kat",
       "officialUrl": "https://kat.utmb.world/",
-      "dateRangeText": "05 - 07 August 2027",
+      "dateRangeText": "KAT100 by UTMB 05 - 07 August 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -259,7 +259,7 @@
       "slug": "kodiak",
       "name": "Kodiak",
       "officialUrl": "https://kodiak.utmb.world/",
-      "dateRangeText": "07 - 10 October 2027",
+      "dateRangeText": "HOKA Kodiak Ultra Marathons by UTMB 07 - 10 October 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -269,7 +269,7 @@
       "slug": "kosciuszko",
       "name": "Kosciuszko",
       "officialUrl": "https://kosciuszko.utmb.world/",
-      "dateRangeText": "25 - 27 November 2027",
+      "dateRangeText": "Ultra-Trail Kosciuszko by UTMB 25 - 27 November 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -279,7 +279,7 @@
       "slug": "kullamannen",
       "name": "Kullamannen",
       "officialUrl": "https://kullamannen.utmb.world/",
-      "dateRangeText": "05 - 06 November 2027",
+      "dateRangeText": "Kullamannen by UTMB 05 - 06 November 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -289,7 +289,7 @@
       "slug": "laketoba",
       "name": "Laketoba",
       "officialUrl": "https://laketoba.utmb.world/",
-      "dateRangeText": "11 - 13 June 2027",
+      "dateRangeText": "Trail of the Kings - Lake Toba by UTMB 11 - 13 June 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -299,7 +299,7 @@
       "slug": "lavaredo",
       "name": "Lavaredo",
       "officialUrl": "https://lavaredo.utmb.world/",
-      "dateRangeText": "23 - 27 June 2027",
+      "dateRangeText": "La Sportiva Lavaredo Ultra Trail by UTMB 23 - 27 June 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -309,7 +309,7 @@
       "slug": "malaysia",
       "name": "Malaysia",
       "officialUrl": "https://malaysia.utmb.world/",
-      "dateRangeText": "04 - 05 September 2027",
+      "dateRangeText": "Malaysia Ultra-Trail by UTMB 04 - 05 September 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -319,7 +319,7 @@
       "slug": "mallorca",
       "name": "Mallorca",
       "officialUrl": "https://mallorca.utmb.world/",
-      "dateRangeText": "30 October - 01 November 2026",
+      "dateRangeText": "Mallorca by UTMB® 30 October - 01 November 2026",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -329,7 +329,7 @@
       "slug": "mogan",
       "name": "Mogan",
       "officialUrl": "https://mogan.utmb.world/",
-      "dateRangeText": "16 - 18 April 2027",
+      "dateRangeText": "Ultra-Trail Mogan by UTMB® 16 - 18 April 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -339,7 +339,7 @@
       "slug": "montblanc",
       "name": "Montblanc",
       "officialUrl": "https://montblanc.utmb.world/",
-      "dateRangeText": "22 - 28 August 2027",
+      "dateRangeText": "HOKA UTMB Mont-Blanc 22 - 28 August 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -349,7 +349,7 @@
       "slug": "montsaintmichel",
       "name": "Montsaintmichel",
       "officialUrl": "https://montsaintmichel.utmb.world/",
-      "dateRangeText": "14 - 17 October 2027",
+      "dateRangeText": "Baie du Mont-Saint-Michel by UTMB 14 - 17 October 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -359,7 +359,7 @@
       "slug": "mount-yun",
       "name": "Mount Yun",
       "officialUrl": "https://mount-yun.utmb.world/",
-      "dateRangeText": "16 - 18 October 2026",
+      "dateRangeText": "Ultra-Trail Mount Yun by UTMB® 16 - 18 October 2026",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -369,7 +369,7 @@
       "slug": "mozart",
       "name": "Mozart",
       "officialUrl": "https://mozart.utmb.world/",
-      "dateRangeText": "5th June 2027",
+      "dateRangeText": "mozart 100 by UTMB 5th June 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -379,7 +379,7 @@
       "slug": "mrww",
       "name": "Mrww",
       "officialUrl": "https://mrww.utmb.world/",
-      "dateRangeText": "15 - 18 July 2027",
+      "dateRangeText": "Monte Rosa Walserwaeg by UTMB 15 - 18 July 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -389,7 +389,7 @@
       "slug": "mut",
       "name": "Mut",
       "officialUrl": "https://mut.utmb.world/",
-      "dateRangeText": "27 - 30 May 2027",
+      "dateRangeText": "Mountain Ultra Trail by UTMB 27 - 30 May 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -399,7 +399,7 @@
       "slug": "nice",
       "name": "Nice",
       "officialUrl": "https://nice.utmb.world/",
-      "dateRangeText": "24 - 27 September 2026",
+      "dateRangeText": "Nice Côte d'Azur by UTMB® 24 - 27 September 2026",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -409,7 +409,7 @@
       "slug": "ohmeudeus",
       "name": "Ohmeudeus",
       "officialUrl": "https://ohmeudeus.utmb.world/",
-      "dateRangeText": "30 April - 02 May 2027",
+      "dateRangeText": "Oh Meu Deus by UTMB 30 April - 02 May 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -419,7 +419,7 @@
       "slug": "oman",
       "name": "Oman",
       "officialUrl": "https://oman.utmb.world/",
-      "dateRangeText": "10 - 12 December 2026",
+      "dateRangeText": "Oman by UTMB® 10 - 12 December 2026",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -429,7 +429,7 @@
       "slug": "pacifictrails",
       "name": "Pacifictrails",
       "officialUrl": "https://pacifictrails.utmb.world/",
-      "dateRangeText": "13 - 15 November 2026",
+      "dateRangeText": "HOKA Pacific Trails California by UTMB 13 - 15 November 2026",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -439,7 +439,7 @@
       "slug": "paraty",
       "name": "Paraty",
       "officialUrl": "https://paraty.utmb.world/",
-      "dateRangeText": "23 - 26 September 2027",
+      "dateRangeText": "Paraty Brazil by UTMB 23 - 26 September 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -449,7 +449,7 @@
       "slug": "pieniny",
       "name": "Pieniny",
       "officialUrl": "https://pieniny.utmb.world/",
-      "dateRangeText": "22 - 25 April 2027",
+      "dateRangeText": "Pieniny by UTMB 22 - 25 April 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -459,7 +459,7 @@
       "slug": "piut",
       "name": "Piut",
       "officialUrl": "https://piut.utmb.world/",
-      "dateRangeText": "09 - 10 July 2027",
+      "dateRangeText": "Paznaun Ischgl Ultra Trail by UTMB 09 - 10 July 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -469,7 +469,7 @@
       "slug": "puerto-vallarta",
       "name": "Puerto Vallarta",
       "officialUrl": "https://puerto-vallarta.utmb.world/",
-      "dateRangeText": "04 - 06 March 2027",
+      "dateRangeText": "Puerto Vallarta by UTMB® 04 - 06 March 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -479,7 +479,7 @@
       "slug": "quito",
       "name": "Quito",
       "officialUrl": "https://quito.utmb.world/",
-      "dateRangeText": "30 July - 01 August 2027",
+      "dateRangeText": "Quito Trail Ecuador by UTMB® 30 July - 01 August 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -489,7 +489,7 @@
       "slug": "restonica",
       "name": "Restonica",
       "officialUrl": "https://restonica.utmb.world/",
-      "dateRangeText": "06 - 10 July 2027",
+      "dateRangeText": "Restonica Trail by UTMB 06 - 10 July 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -499,7 +499,7 @@
       "slug": "rothrock",
       "name": "Rothrock",
       "officialUrl": "https://rothrock.utmb.world/",
-      "dateRangeText": "14 - 16 May 2027",
+      "dateRangeText": "Rothrock by UTMB 14 - 16 May 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -509,7 +509,7 @@
       "slug": "saint-jacques",
       "name": "Saint Jacques",
       "officialUrl": "https://saint-jacques.utmb.world/",
-      "dateRangeText": "18 - 20 June 2027",
+      "dateRangeText": "Trail du Saint Jacques by UTMB 18 - 20 June 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -519,7 +519,7 @@
       "slug": "shudao",
       "name": "Shudao",
       "officialUrl": "https://shudao.utmb.world/",
-      "dateRangeText": "06 - 08 November 2026",
+      "dateRangeText": "Ultra-Trail Shudao by UTMB® 06 - 08 November 2026",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -529,7 +529,7 @@
       "slug": "skylinescotland",
       "name": "Skylinescotland",
       "officialUrl": "https://skylinescotland.utmb.world/",
-      "dateRangeText": "17 - 19 September 2027",
+      "dateRangeText": "Skyline Scotland by UTMB® 17 - 19 September 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -539,7 +539,7 @@
       "slug": "snowbasin",
       "name": "Snowbasin",
       "officialUrl": "https://snowbasin.utmb.world/",
-      "dateRangeText": "16 - 18 September 2027",
+      "dateRangeText": "Snowbasin by UTMB 16 - 18 September 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -549,7 +549,7 @@
       "slug": "speedgoat",
       "name": "Speedgoat",
       "officialUrl": "https://speedgoat.utmb.world/",
-      "dateRangeText": "22 - 24 July 2027",
+      "dateRangeText": "Speedgoat Mountain Races by UTMB 22 - 24 July 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -559,7 +559,7 @@
       "slug": "stubai",
       "name": "Stubai",
       "officialUrl": "https://stubai.utmb.world/",
-      "dateRangeText": "02 - 03 July 2027",
+      "dateRangeText": "Stubai Ultra Trail by UTMB 02 - 03 July 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -569,7 +569,7 @@
       "slug": "tarawera",
       "name": "Tarawera",
       "officialUrl": "https://tarawera.utmb.world/",
-      "dateRangeText": "13 - 14 February 2027",
+      "dateRangeText": "Tarawera Ultra-Trail by UTMB 13 - 14 February 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -579,7 +579,7 @@
       "slug": "tenerife",
       "name": "Tenerife",
       "officialUrl": "https://tenerife.utmb.world/",
-      "dateRangeText": "08 - 10 April 2027",
+      "dateRangeText": "Tenerife Bluetrail by UTMB® 08 - 10 April 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -589,7 +589,7 @@
       "slug": "torrencial",
       "name": "Torrencial",
       "officialUrl": "https://torrencial.utmb.world/",
-      "dateRangeText": "24 - 27 June 2027",
+      "dateRangeText": "Torrencial Chile by UTMB 24 - 27 June 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -599,7 +599,7 @@
       "slug": "transjeju",
       "name": "Transjeju",
       "officialUrl": "https://transjeju.utmb.world/",
-      "dateRangeText": "02 - 04 October 2026",
+      "dateRangeText": "TransJeju by UTMB 02 - 04 October 2026",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -609,7 +609,7 @@
       "slug": "translantau",
       "name": "Translantau",
       "officialUrl": "https://translantau.utmb.world/",
-      "dateRangeText": "13 - 15 November 2026",
+      "dateRangeText": "Translantau™ by UTMB® 13 - 15 November 2026",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -619,7 +619,7 @@
       "slug": "uta",
       "name": "Uta",
       "officialUrl": "https://uta.utmb.world/",
-      "dateRangeText": "13 - 16 May 2027",
+      "dateRangeText": "HOKA Ultra-Trail Australia by UTMB 13 - 16 May 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -629,7 +629,7 @@
       "slug": "valdaran",
       "name": "Valdaran",
       "officialUrl": "https://valdaran.utmb.world/",
-      "dateRangeText": "07 - 11 July 2027",
+      "dateRangeText": "HOKA Val D'Aran by UTMB® 07 - 11 July 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -639,7 +639,7 @@
       "slug": "ventoux",
       "name": "Ventoux",
       "officialUrl": "https://ventoux.utmb.world/",
-      "dateRangeText": "23 - 25 April 2027",
+      "dateRangeText": "Grand Raid Ventoux by UTMB 23 - 25 April 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -649,7 +649,7 @@
       "slug": "verbier",
       "name": "Verbier",
       "officialUrl": "https://verbier.utmb.world/",
-      "dateRangeText": "09 - 11 July 2027",
+      "dateRangeText": "Trail Verbier St Bernard by UTMB 09 - 11 July 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -659,7 +659,7 @@
       "slug": "vietnamhighlands",
       "name": "Vietnamhighlands",
       "officialUrl": "https://vietnamhighlands.utmb.world/",
-      "dateRangeText": "07 - 10 January 2027",
+      "dateRangeText": "Vietnam Highlands Trail by UTMB 07 - 10 January 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -669,7 +669,7 @@
       "slug": "whistler",
       "name": "Whistler",
       "officialUrl": "https://whistler.utmb.world/",
-      "dateRangeText": "25 - 27 June 2027",
+      "dateRangeText": "Ultra Trail Whistler by UTMB 25 - 27 June 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -679,7 +679,7 @@
       "slug": "wildstrubel",
       "name": "Wildstrubel",
       "officialUrl": "https://wildstrubel.utmb.world/",
-      "dateRangeText": "09 - 12 September 2027",
+      "dateRangeText": "Wildstrubel by UTMB® 09 - 12 September 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -689,7 +689,7 @@
       "slug": "xiamen",
       "name": "Xiamen",
       "officialUrl": "https://xiamen.utmb.world/",
-      "dateRangeText": "14 - 15 March 2026",
+      "dateRangeText": "2026 Warhorse Ultra-Trail Xiamen by UTMB® 14 - 15 March 2026",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -699,7 +699,7 @@
       "slug": "xtrail",
       "name": "Xtrail",
       "officialUrl": "https://xtrail.utmb.world/",
-      "dateRangeText": "05 - 07 March 2027",
+      "dateRangeText": "Xtrail by UTMB® 05 - 07 March 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
@@ -709,7 +709,7 @@
       "slug": "zugspitz",
       "name": "Zugspitz",
       "officialUrl": "https://zugspitz.utmb.world/",
-      "dateRangeText": "17 - 20 June 2027",
+      "dateRangeText": "Zugspitz Ultra Trail by UTMB 17 - 20 June 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
