@@ -1207,6 +1207,31 @@
         "content utmb ® world utmb world series events select the event you're interested in register to discover the race asia 07 - 10 january 2027 05 - 07 march 2027 09 - 11 april 2027 16 - 18 april 2027 29 april - 02 may 2027 11 - 13 june 2027 17 -"
       ],
       "description": "Potentially relevant page text changed. Snippets and categories are automated hints, not confirmed facts."
+    },
+    {
+      "raceId": "andorra",
+      "detectedAt": "2026-12-21T10:46:39+00:00",
+      "type": "page_keyword_change",
+      "status": "needs_review",
+      "sourceUrl": "https://andorra.utmb.world/",
+      "categories": [
+        {
+          "category": "eligibility",
+          "priority": "high"
+        }
+      ],
+      "addedEvidenceSnippets": [
+        "0 km elevation gain 3400 m+ race details full 13th june 2027 trail 21k race category running stones 1 distance 24.9 km elevation gain 1350 m+ race details registrations open 13th june 2027 trail 10km distance 10 km elevation gain 500 m+ race details",
+        "9 km elevation gain 3900 m+ race details full 12th june 2027 trail 50k race category running stones 2 distance 50 km elevation gain 3400 m+ race details full 13th june 2027 trail 21k race category running stones 1 distance 24.9 km elevation gain 135"
+      ],
+      "removedEvidenceSnippets": [
+        "0k race category running stones 2 distance 50 km elevation gain 3400 m+ race details registrations open 13th june 2027 trail 21k race category running stones 1 distance 24.9 km elevation gain 1350 m+ race details registrations open 13th june 2027",
+        "9 km elevation gain 3900 m+ race details full 12th june 2027 trail 50k race category running stones 2 distance 50 km elevation gain 3400 m+ race details registrations open 13th june 2027 trail 21k race category running stones 1 distance 24.9 km elev",
+        "gain 3400 m+ race details registrations open 13th june 2027 trail 21k race category running stones 1 distance 24.9 km elevation gain 1350 m+ race details registrations open 13th june 2027 trail 10km distance 10 km elevation gain 500 m+ race details"
+      ],
+      "description": "Potentially relevant page text changed. Snippets and categories are automated hints, not confirmed facts.",
+      "issueNumber": 17,
+      "issueUrl": "https://github.com/iamkarenchen-boop/trailrace-app/issues/17"
     }
   ]
 }
