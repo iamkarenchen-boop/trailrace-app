@@ -1,8 +1,8 @@
 {
   "source": "https://utmb.world/utmb-world-series-events",
-  "checkedAt": "2026-12-22T10:20:08+00:00",
+  "checkedAt": "2026-12-23T10:11:27+00:00",
   "scope": "event_series_only",
-  "count": 71,
+  "count": 72,
   "events": [
     {
       "id": "utmbseries_alsace",
@@ -40,6 +40,16 @@
       "name": "Arcofattrition",
       "officialUrl": "https://arcofattrition.utmb.world/",
       "dateRangeText": "Arc of Attrition by UTMB® 22 - 24 January 2027",
+      "eventDate": null,
+      "sourceUrl": "https://utmb.world/utmb-world-series-events",
+      "dateVerified": false
+    },
+    {
+      "id": "utmbseries_aspensnowmass",
+      "slug": "aspensnowmass",
+      "name": "Aspensnowmass",
+      "officialUrl": "https://aspensnowmass.utmb.world/",
+      "dateRangeText": "Ultra Trail Aspen Snowmass by UTMB® 27 - 29 August 2027",
       "eventDate": null,
       "sourceUrl": "https://utmb.world/utmb-world-series-events",
       "dateVerified": false
